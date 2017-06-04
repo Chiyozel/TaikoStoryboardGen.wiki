@@ -2,9 +2,7 @@
 #### Additional Parameters
 * **Don Lane**: Angle of the Don lane.
 * **Kat Lane**: Angle of the Kat lane.
-Example, using 10° for the Don lane and -10° for the Kat lane:
-
-Video
+Example video, using 10° for the Don lane and -10° for the Kat lane:
 
 ## Star
 Video
@@ -16,11 +14,11 @@ Video
 #### Additional Parameters
 * **Angle Offset** (in degrees): The angular offset between two consecutive notes.
 
-Video
+Example video, using an angle offset of 5°:
 
 ## Cone
 #### Additional Parameters
 * **Cone Angle** (in degrees): The angular width of the cone in which notes scroll.
 * **Frequency**: The speed of the wave generating the angular position of each note.
 
-Video
+Example video, using a cone angle of 15° and a frequency of 2.5:
