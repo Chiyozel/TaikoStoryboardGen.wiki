@@ -2,7 +2,7 @@
 #### Additional Parameters
 * **Frequency**: The speed of the z-tangent wave.
 
-Example video, using a frequency of 1:
+[Example video, using a frequency of 1](https://www.youtube.com/watch?v=EYBuiOfEoRU)
 
 ## Horizontal Wave
 #### Additional Parameters
