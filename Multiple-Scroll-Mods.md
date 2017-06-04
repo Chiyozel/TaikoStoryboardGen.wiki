@@ -21,4 +21,4 @@ Example video, using an angle offset of 5°:
 * **Cone Angle** (in degrees): The angular width of the cone in which notes scroll.
 * **Frequency**: The speed of the wave generating the angular position of each note.
 
-Example video, using a cone angle of 15° and a frequency of 2.5:
+[Example video, using a cone angle of 15° and a frequency of 2.5](https://www.youtube.com/watch?v=BXzByh9CHeI)
