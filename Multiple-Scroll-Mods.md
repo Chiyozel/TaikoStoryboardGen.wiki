@@ -9,7 +9,7 @@
 Video
 
 ## Split
-Video
+[Example Video](https://www.youtube.com/watch?v=BP1KLlQCFTE)
 
 ## Spiral
 #### Additional Parameters
