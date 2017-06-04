@@ -34,7 +34,7 @@ Example video, using an amplitude of 2.0, a frequency of 1 and Tween Type #0:
 * **Horizontal Tween Type**: The doublet used for the horizontal component of the scroll.
 * **Vertical Tween Type**: The quadruplet used for the vertical component of the scroll.
 
-Example video, using an amplitude of 2.0, a frequency of 2, Horizontal Tween type #1 and Vertical Tween type #0:
+[Example video, using an amplitude of 2.0, a frequency of 2, Horizontal Tween type #1 and Vertical Tween type #0](https://www.youtube.com/watch?v=lNU3uefKrz0)
 
 ## Brake
 [Example Video](https://www.youtube.com/watch?v=YOcFGCkPnDg)
