@@ -9,7 +9,7 @@ Video
 Video
 
 ## Flashlight II
-Video
+[Example Video](https://www.youtube.com/watch?v=eSgahOhIah0)
 
 ## Confusion
 [Example Video](https://www.youtube.com/watch?v=f2LJlUI8MPQ)
