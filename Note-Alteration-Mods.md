@@ -6,7 +6,7 @@ Video
 Video
 
 ## Hidden II
-Video
+[Example Video](https://www.youtube.com/watch?v=CJJ2HZ7ttr8)
 
 ## Flashlight II
 [Example Video](https://www.youtube.com/watch?v=eSgahOhIah0)
