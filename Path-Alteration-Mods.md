@@ -17,12 +17,12 @@
 * **Amplitude**: The difference in height between the top and bottom points in the wave. 1.0 Amplitude = 25 pixels.
 * **Tween Type**: The tween quadruplet used for the wave.
 
-Example video, using an amplitude of 2.0, a frequency of 2 and Tween Type #0:
+[Example video, using an amplitude of 2.0, a frequency of 2 and Tween Type #0](https://youtu.be/Qs4A7BtZpmw)
 
 ## Double Vertical Wave
 #### Additional Parameters
 * **Frequency**: How often a tween quadruplet happens while scrolling.
-* **Amplitude**: The difference in height between the top and bottom points in the wave.
+* **Amplitude**: The difference in height between the top and bottom points in the wave. 1.0 Amplitude = 25 pixels.
 * **Tween Type**: The tween quadruplet used for the wave.
 
 [Example video, using an amplitude of 2.0, a frequency of 1 and Tween Type #0](https://www.youtube.com/watch?v=waFQUh7IOVE)
@@ -30,7 +30,7 @@ Example video, using an amplitude of 2.0, a frequency of 2 and Tween Type #0:
 ## Compound Wave
 #### Additional Parameters
 * **Frequency**: How often a wave element happens while scrolling.
-* **Amplitude**: The difference in height between the top and bottom points in the wave.
+* **Amplitude**: The difference in height between the top and bottom points in the wave. 1.0 Amplitude = 25 pixels.
 * **Horizontal Tween Type**: The doublet used for the horizontal component of the scroll.
 * **Vertical Tween Type**: The quadruplet used for the vertical component of the scroll.
 
@@ -46,7 +46,7 @@ Example video, using an amplitude of 2.0, a frequency of 2 and Tween Type #0:
 ## Bounce
 #### Additional Parameters
 * **Frequency**: How often a tween quadruplet happens while scrolling.
-* **Amplitude**: The difference in height between the top and bottom points in the wave.
+* **Amplitude**: The difference in height between the top and bottom points in the wave. 1.0 Amplitude = 25 pixels.
 * **Tween Type**: The tween quadruplet used for the wave.
 
 [Example video, using an amplitude of 2.0, a frequency of 4 and Tween Type #0](https://www.youtube.com/watch?v=8GVGn4RO9ok)
