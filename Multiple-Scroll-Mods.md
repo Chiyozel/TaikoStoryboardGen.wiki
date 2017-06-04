@@ -6,7 +6,7 @@
 [Example video, using 10° for the Don lane and -10° for the Kat lane](https://www.youtube.com/watch?v=h8UzCn9zgUs)
 
 ## Star
-Video
+[Example Video](https://www.youtube.com/watch?v=ReeiO-reEIA)
 
 ## Split
 [Example Video](https://www.youtube.com/watch?v=BP1KLlQCFTE)
