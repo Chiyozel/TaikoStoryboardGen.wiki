@@ -41,7 +41,7 @@ Video
 
 
 ## Boost
-Video
+[Example Video](https://www.youtube.com/watch?v=DeN123Cmeyc)
 
 ## Bounce
 #### Additional Parameters
@@ -49,4 +49,4 @@ Video
 * **Amplitude**: The difference in height between the top and bottom points in the wave.
 * **Tween Type**: The tween quadruplet used for the wave.
 
-Example video, using an amplitude of 2.0, a frequency of 4 and Tween Type #0:
+[Example video, using an amplitude of 2.0, a frequency of 4 and Tween Type #0](https://www.youtube.com/watch?v=8GVGn4RO9ok)
