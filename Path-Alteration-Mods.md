@@ -25,7 +25,7 @@ Example video, using an amplitude of 2.0, a frequency of 2 and Tween Type #0:
 * **Amplitude**: The difference in height between the top and bottom points in the wave.
 * **Tween Type**: The tween quadruplet used for the wave.
 
-Example video, using an amplitude of 2.0, a frequency of 1 and Tween Type #0:
+[Example video, using an amplitude of 2.0, a frequency of 1 and Tween Type #0](https://www.youtube.com/watch?v=waFQUh7IOVE)
 
 ## Compound Wave
 #### Additional Parameters
