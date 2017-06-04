@@ -9,7 +9,7 @@ Example video, using a frequency of 1:
 * **Frequency**: How often each tween doublet happens while scrolling.
 * **Tween Type**: The tween doublet used for the wave.
 
-Example video, using a frequency of 1 and Tween Type #3:
+[Example video, using a frequency of 1 and Tween Type #3](https://www.youtube.com/watch?v=WDDWZjO1t5I)
 
 ## Vertical Wave
 #### Additional Parameters
