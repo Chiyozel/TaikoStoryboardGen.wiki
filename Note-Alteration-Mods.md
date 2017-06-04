@@ -1,6 +1,6 @@
 None of these mods require additional parameters.
 ## Not Abekobe
-Video
+[Example Video](https://www.youtube.com/watch?v=GdUGSCX7TPQ)
 
 ## Hidden
 [Example Video](https://www.youtube.com/watch?v=gWa6ZVFZdKU)
