@@ -3,7 +3,7 @@ None of these mods require additional parameters.
 Video
 
 ## Hidden
-Video
+[Example Video](https://www.youtube.com/watch?v=gWa6ZVFZdKU)
 
 ## Hidden II
 [Example Video](https://www.youtube.com/watch?v=CJJ2HZ7ttr8)
