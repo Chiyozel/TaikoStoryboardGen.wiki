@@ -15,7 +15,7 @@ Video
 #### Additional Parameters
 * **Angle Offset** (in degrees): The angular offset between two consecutive notes.
 
-Example video, using an angle offset of 5°:
+[Example video, using an angle offset of 5°](https://youtu.be/fIPlXDEeZ-4)
 
 ## Cone
 #### Additional Parameters
