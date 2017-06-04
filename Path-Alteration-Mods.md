@@ -37,7 +37,7 @@ Example video, using an amplitude of 2.0, a frequency of 1 and Tween Type #0:
 Example video, using an amplitude of 2.0, a frequency of 2, Horizontal Tween type #1 and Vertical Tween type #0:
 
 ## Brake
-Video
+[Example Video](https://www.youtube.com/watch?v=YOcFGCkPnDg)
 
 
 ## Boost
