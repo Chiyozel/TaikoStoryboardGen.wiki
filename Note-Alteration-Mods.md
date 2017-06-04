@@ -15,4 +15,6 @@ Video
 Video
 
 ## Abekobe
-Video
+Changes the note's displayed color to its opposite.
+
+[Example Video](https://www.youtube.com/watch?v=1Py_GuTqAnM)
